@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+.env
+data/store.json
+data/*.local.json
+data/*.tmp
+coverage/
